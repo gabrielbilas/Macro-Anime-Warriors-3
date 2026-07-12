@@ -1,0 +1,14 @@
+{
+  "join_x": "637",
+  "join_y": "484",
+  "join_interval": 1,
+  "card_x": "656",
+  "card_y": "350",
+  "card_interval": 2,
+  "replay_x": "656",
+  "replay_y": "360",
+  "replay_interval": 1,
+  "start_btn_x": "656",
+  "start_btn_y": "370",
+  "start_btn_interval": 1
+}
